@@ -1,7 +1,10 @@
+from utils import student_name,roll_number
 from add_book import add
 from issue_book import issue
 from show_books import show
 from return_book import return_book
+
+
 
 def library():
     while True:
@@ -23,5 +26,8 @@ def library():
         else:
             print("Invalid choice")
 nm=input("Enter you name : ")
+roll=input("Enter you roll no: ")
+student_name.append(nm)
+roll_number.append(roll)
 print(" **********Welcome to the Digital Libraray",nm,"**********")         
 library()
